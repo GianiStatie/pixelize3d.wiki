@@ -17,6 +17,7 @@ Mid priority
 
 Low priority
 - [ ] export normal maps
+- [ ] adding outline to the exported sprite
 - [ ] give users the ability to upload their own color space for the color_shader
 - [ ] add ability to add weapons to character
 - [ ] add character creation screen
