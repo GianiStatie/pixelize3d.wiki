@@ -16,6 +16,9 @@ Mid priority
 - [ ] add the ability for the user to blend between two animations
 
 Low priority
+- [ ] give users the ability to upload their own color space for the color_shader
+
+Low priority
 - [ ] export normal maps
 - [ ] add ability to add weapons to character
 - [ ] add character creation screen
