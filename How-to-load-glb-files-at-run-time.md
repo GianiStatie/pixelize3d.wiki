@@ -4,4 +4,5 @@
 ## Other useful links
 * https://github.com/godotengine/godot-docs/issues/6385
 * https://github.com/you-win/godot-dynamic-gltf-loader
-Drag and drop : https://youtu.be/72KvbrWFA4E?si=Jf_EfHDDb8TF8jjh
+
+* Drag and drop : https://youtu.be/72KvbrWFA4E?si=Jf_EfHDDb8TF8jjh
