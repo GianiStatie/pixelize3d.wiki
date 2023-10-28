@@ -1,6 +1,7 @@
 * Outline shader: https://godotshaders.com/shader/2d-outline-inline/
 
 * Normal as albedo color shader :
+
 uniform sampler2D normal_roughness_texture : hint_normal_roughness_texture, repeat_disable, filter_nearest;
 
 void fragment() {
