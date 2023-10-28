@@ -14,6 +14,7 @@ In this page we're going to list the features that we want to implement for Pixe
 ## Mid priority
 - [ ] the users can select what animations they want to export
 - [ ] add the ability for the user to blend between two animations
+- [ ] have the app come with a animation library which can be used with Mixamo skeletons
 
 ## Low priority
 - [ ] export normal maps
