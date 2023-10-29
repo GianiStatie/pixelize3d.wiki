@@ -5,10 +5,10 @@ In this page we're going to list the features that we want to implement for Pixe
 ## High priority
 - [ ] the application must be a standalone
 	- [ ] the users can load a blender character
-	- [ ] the users can select whether they want to use the color_space_shader 
+	- [x] the users can select whether they want to use the color_space_shader 
 	- [ ] the users can select the fps
-	- [ ] the users can select the number of sprites per row
-	- [ ] the users can select the angles at which the character is facing
+        - [ ] the users can select the angles at which the character is facing
+- [ ] export button for number of sprites per row
 - [ ] [BUG] remove the green background from the color_space_shader
 
 ## Mid priority
