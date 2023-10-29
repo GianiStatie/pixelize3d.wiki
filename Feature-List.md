@@ -20,5 +20,6 @@ In this page we're going to list the features that we want to implement for Pixe
 - [ ] export normal maps
 - [ ] adding outline to the exported sprite
 - [ ] give users the ability to upload their own color space for the color_shader
+- [ ] export models to fit 2D skeletons
 - [ ] add ability to add weapons to character
 - [ ] add character creation screen
